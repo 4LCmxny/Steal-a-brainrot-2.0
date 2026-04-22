@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Steal a Brainrot Hub</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      padding: 30px;
+      background: #111;
+      box-shadow: 0 0 10px black;
+    }
+
+    h1 {
+      color: #00ff99;
+      margin: 0;
+    }
+
+    /* Tabs */
+    .tabs {
+      display: flex;
+      justify-content: center;
+      background: #1a1a1a;
+      border-bottom: 2px solid #00ff99;
+    }
+
+    .tab {
+      padding: 15px 20px;
+      cursor: pointer;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .tab:hover {
+      background: #00ff99;
+      color: black;
+    }
+
+    .active {
+      background: #00ff99;
+      color: black;
+    }
+
+    /* Sections */
+    .section {
+      display: none;
+      padding: 30px;
+    }
+
+    .show {
+      display: block;
+    }
+
+    .card {
+      background: #222;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px #000;
+    }
+
+    ul {
+      text-align: left;
+      color: #ddd;
+      line-height: 1.6;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #00ff99;
+      color: black;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      background: #00cc77;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>🧠 Steal a Brainrot Hub</h1>
+  <p>Pro tips, strategies & guides</p>
+</header>
+
+<!-- Tabs -->
+<div class="tabs">
+  <div class="tab active" onclick="showTab('home')">Home</div>
+  <div class="tab" onclick="showTab('tips')">Tips</div>
+  <div class="tab" onclick="showTab('pro')">Pro Strategies</div>
+  <div class="tab" onclick="showTab('play')">Play</div>
+</div>
+
+<!-- HOME -->
+<div id="home" class="section show">
+  <div class="card">
+    <h2>👋 Welcome</h2>
+    <p>This is your Steal a Brainrot hub. Use the tabs above to explore strategies and tips.</p>
+  </div>
+</div>
+
+<!-- TIPS -->
+<div id="tips" class="section">
+  <div class="card">
+    <h2>⚡ Basic Tips</h2>
+    <ul>
+      <li>Stay hidden before attacking</li>
+      <li>Watch fights and third-party them</li>
+      <li>Don’t chase — bait players instead</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PRO STRATEGIES -->
+<div id="pro" class="section">
+  <div class="card">
+    <h2>🏆 Pro Strategies</h2>
+    <ul>
+      <li>💀 Third-party fights for easy steals</li>
+      <li>👀 Follow high-value players quietly</li>
+      <li>🎯 Fake retreats to bait enemies</li>
+      <li>⚡ Use unpredictable movement patterns</li>
+      <li>🧠 Memorize spawn points and camp routes</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PLAY -->
+<div id="play" class="section">
+  <div class="card">
+    <h2>🎮 Play Roblox</h2>
+    <p>Jump into the game here:</p>
+    <a class="btn" href="https://www.roblox.com" target="_blank">Play Now</a>
+  </div>
+</div>
+
+<script>
+  function showTab(tabId) {
+    let sections = document.querySelectorAll(".section");
+    let tabs = document.querySelectorAll(".tab");
+
+    sections.forEach(s => s.classList.remove("show"));
+    tabs.forEach(t => t.classList.remove("active"));
+
+    document.getElementById(tabId).classList.add("show");
+    event.target.classList.add("active");
+  }
+</script>
+
+</body>
+</html>
